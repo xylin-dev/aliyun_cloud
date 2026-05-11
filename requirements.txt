@@ -1,0 +1,4 @@
+alibabacloud_ecs20140526>=7.0.0
+alibabacloud_tea_openapi>=0.3.13
+alibabacloud_tea_util>=0.3.13
+python-dotenv>=1.0.1
